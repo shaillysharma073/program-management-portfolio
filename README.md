@@ -13,6 +13,14 @@ How I structure multi-stakeholder work so that decisions turn into dated, owned 
 
 Related: [ParcelPath board alignment](https://github.com/shaillysharma073/strategy-execution-portfolio/blob/main/case-studies/parcelpath-customer-acquisition.md).
 
+## Full program simulations
+End-to-end programs with diagnosis, options, plan, RAID, budget, results, an Excel tracker and a steering deck. Company data is invented.
+
+| Program | Focus |
+|---|---|
+| [Small-business growth](programs/northwind-smb-growth/README.md) | Acquisition, onboarding, stage gates |
+| [Multi-brand delivery transformation](programs/lumen-delivery-transformation/README.md) | Intake, capacity, on-time delivery |
+
 ## My delivery operating model
 
 ```mermaid
