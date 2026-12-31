@@ -41,5 +41,7 @@ flowchart TD
 - [RAID and decision log](templates/raid-and-decision-log.md)
 - [Plan, dependencies and benefits](templates/plan-and-benefits.md)
 
+- [Toolkit, methods and technical fluency](toolkit.md)
+
 ## Conclusion
 A plan is only useful if someone owns each line of it and someone reviews it. These documents show how I keep both true.
