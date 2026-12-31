@@ -6,6 +6,8 @@
 I led product development from scratch for a Databricks-native, no-code platform that turns governed data into REST APIs.
 
 ## Problem and context (plain English)
+> 🟡 **Draft for Shailly to confirm:** suggested wording, not yet confirmed.
+
 Teams often have data they cannot easily share with other systems. Building each connection by hand takes engineering time, and access must stay controlled.
 
 ## What I owned
@@ -21,6 +23,8 @@ flowchart LR
 ```
 
 ## Key product choices and their trade-offs
+> 🟡 **Draft for Shailly to confirm:** suggested wording, not yet confirmed.
+
 These describe the product as delivered. They are not a record of a formal options review.
 
 | Choice | Benefit | Trade-off |
@@ -31,6 +35,8 @@ These describe the product as delivered. They are not a record of a formal optio
 | API key management | Access can be issued and controlled | Keys need lifecycle handling |
 
 ## Stakeholders
+> 🟡 **Draft for Shailly to confirm:** suggested wording, not yet confirmed.
+
 Product (me), development, data users and API consumers.
 
 ## Results
@@ -40,4 +46,6 @@ Product (me), development, data users and API consumers.
 Test load and conditions are not published here, so read the response time as an observed test result, not a service guarantee.
 
 ## What I would do differently
+> 🟡 **Draft for Shailly to confirm:** suggested wording, not yet confirmed.
+
 Agree written acceptance criteria and performance conditions before testing, so results are easier to interpret.
